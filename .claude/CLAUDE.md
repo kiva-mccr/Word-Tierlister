@@ -21,7 +21,7 @@ guide (code graphs, the file map, options, tests, builds); the roadmap (steps, s
 - Run pyflakes before finishing (re-exports in tierlist.py and a few test imports are known noise).
 - GitHub's test workflows (tests.yml, macos.yml) skip a push that changes only `.md` files, docs or images (asked for:
   a waste of time there); anything touching code still runs them. Pull requests get Linux + Windows (with a quick
-  check job: check_release static + pyflakes src tools); macOS runs on pushes to main, nightly and by hand only (F-51).
+  check job: check_release static + pyflakes src tools); macOS runs on pushes to main and by hand only (F-51; its nightly run was stopped while development is paused).
   Locally, for a text-only or removal change, run just the tests that cover it.
 - Every new widget or behaviour gets a `tests/_selftest_*.py` (first line `import _paths`) and a line in
   `tests/run_tests.sh`.
